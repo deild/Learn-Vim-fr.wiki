@@ -1,4 +1,4 @@
-* README.md
+* README.md ✅ 
 * ch01_starting_vim.md
 * ch02_buffers_windows_tabs.md
 * ch03_opening_and_searching_files.md
