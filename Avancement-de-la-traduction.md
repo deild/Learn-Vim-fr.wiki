@@ -1,5 +1,5 @@
-* README.md ✅ 
-* ch01_starting_vim.md
+* README_fr.md ✅ 🇫🇷 
+* ch01_starting_vim_fr.md 🚧 
 * ch02_buffers_windows_tabs.md
 * ch03_opening_and_searching_files.md
 * ch04_vim_grammar.md
